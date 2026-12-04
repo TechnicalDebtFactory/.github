@@ -9,6 +9,6 @@
 
 ---
 
-We produce technical debt at industrial scale. Every repository leaves the line with at least one `// TODO: clean this up`, a workaround that quietly became permanent, and a dependency nobody dares to upgrade.
+Technical debt produced at industrial scale, workaround that quietly became permanent, and a dependency nobody dares to upgrade.
 
-Interest compounds daily. Refactoring is scheduled for next sprint.
+Refactoring is scheduled for next sprint.
