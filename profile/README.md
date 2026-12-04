@@ -5,8 +5,10 @@
   </picture>
 </p>
 
-<p align="center"><em>Personal projects and infrastructure, shipped with interest.</em></p>
+<p align="center"><em>Tomorrow's legacy code, manufactured today.</em></p>
 
 ---
 
-This organization hosts personal projects and the infrastructure that runs them. Some may become public or shared with friends over time.
+We produce technical debt at industrial scale. Every repository leaves the line with at least one `// TODO: clean this up`, a workaround that quietly became permanent, and a dependency nobody dares to upgrade.
+
+Interest compounds daily. Refactoring is scheduled for next sprint.
